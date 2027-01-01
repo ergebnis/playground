@@ -4,7 +4,6 @@
 [![Integrate](https://github.com/ergebnis/playground/workflows/Integrate/badge.svg)](https://github.com/ergebnis/playground/actions)
 [![Merge](https://github.com/ergebnis/playground/workflows/Merge/badge.svg)](https://github.com/ergebnis/playground/actions)
 [![Release](https://github.com/ergebnis/playground/workflows/Release/badge.svg)](https://github.com/ergebnis/playground/actions)
-[![Renew](https://github.com/ergebnis/playground/workflows/Renew/badge.svg)](https://github.com/ergebnis/playground/actions)
 
 [![Code Coverage](https://codecov.io/gh/ergebnis/playground/branch/main/graph/badge.svg)](https://codecov.io/gh/ergebnis/playground)
 
